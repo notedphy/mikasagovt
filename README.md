@@ -56,10 +56,26 @@
 ## 📦 Installation
 
 1. Download **mikasagovt.zip** file
-2. Open Magisk Manager
+2. Open Magisk Manager / KernelSU / APatch
 3. Select **Modules** → **Install from storage**
 4. Select **mikasagovt.zip** file
 5. Reboot device
+
+## 📁 Module Structure
+
+```
+mikasagovt.zip
+├── module.prop
+├── customize.sh         (main installer - recommended)
+├── service.sh           (boot script)
+├── post-fs-data.sh      (early boot script)
+└── README.md
+```
+
+**Note:** The module is compatible with:
+- ✅ Magisk 20.4+
+- ✅ KernelSU
+- ✅ APatch
 
 ## 📊 Logging
 
