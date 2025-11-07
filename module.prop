@@ -1,0 +1,8 @@
+id=mikasagovt
+name=Mikasa Governor Tweak
+version=1.0
+versionCode=1
+author=anothernop
+description=Optimize all CPU governors for better performance and battery life. Automatically detects and tweaks Interactive, OnDemand, Conservative, Schedutil and other governors.
+support=https://github.com/notedphy/mikasagovt
+updateJson=https://raw.githubusercontent.com/notedphy/mikasagovt/main/update.json
